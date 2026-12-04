@@ -1,3 +1,4 @@
+sts.amazonaws.com #SensorPush
 manage.kmail-lists.com #Maik subscriptions
 newsstand.googleusercontent.com #Google News pictures
 1377x.to #Torrent
