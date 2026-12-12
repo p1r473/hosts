@@ -1,3 +1,5 @@
+account.production-public.tubi.io #Tubi
+user-queue.production-public.tubi.io #Tubi
 m.stripe.network #Stripe
 1377x.to #Torrent
 1drv.ms #OneDrive
