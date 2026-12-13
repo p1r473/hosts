@@ -1,6 +1,3 @@
-account.production-public.tubi.io #Tubi
-user-queue.production-public.tubi.io #Tubi
-m.stripe.network #Stripe
 1377x.to #Torrent
 1drv.ms #OneDrive
 27qc0ib0er.algolia.io #Patreon mobile app search
@@ -9,6 +6,7 @@ m.stripe.network #Stripe
 aa.google.com
 ab40.mktossl.com #CNAME for info.expel.io
 aboutmyip.com
+account.production-public.tubi.io #Tubi
 accounts.adafruit.com
 accounts.us1.gigya.com #iRobot Android app
 activity.windows.com #Cloud backup for Microsoft Authenticator
@@ -188,6 +186,7 @@ members.ip-api.com
 mobilenetworkscoring-pa.googleapis.com #Canary Android app push notifications
 mozilla.cloudflare-dns.com
 msftncsi.com #MS connectivity status checker indicator
+m.stripe.network #Stripe
 mtalk.google.com
 myip.dnsomatic.com
 myip.ms #IP Threat Feed
@@ -296,6 +295,7 @@ usa.kaspersky.com
 us.data2.mobile.pendo.io #Morgan Report
 us.data3.mobile.pendo.io #Morgan Report
 userlocation.googleapis.com
+user-queue.production-public.tubi.io #Tubi
 utclient.utorrent.com #uTorrent client
 v2.zopim.com #aoeah.com helpdesk
 video-fa.scdn.co #Spotify videos
