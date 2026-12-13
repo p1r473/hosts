@@ -1,3 +1,7 @@
+us-east1-aws.api.snapchat.com #Snapchat
+gcp.api.snapchat.com #Snapchat
+usc1-gcp-v62.api.snapchat.com #Snapchat
+us-central1-gcp.api.snapchat.com #Snapchat
 gateway.facebook.com #Facebook messenger
 1377x.to #Torrent
 1drv.ms #OneDrive
