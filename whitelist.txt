@@ -1,3 +1,5 @@
+b-graph.facebook.com #Facebook
+graph-fallback.facebook.com #Facebook
 graph.instagram.com #Instagram
 graph-fallback.instagram.com #Instagram
 i-fallback.instagram.com #Instagram
