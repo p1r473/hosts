@@ -1,3 +1,4 @@
+graph.instagram.com
 us-east1-aws.api.snapchat.com #Snapchat
 gcp.api.snapchat.com #Snapchat
 usc1-gcp-v62.api.snapchat.com #Snapchat
