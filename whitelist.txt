@@ -1,6 +1,6 @@
-graph.instagram.com
-graph-fallback.instagram.com
-i-fallback.instagram.com
+graph.instagram.com #Instagram
+graph-fallback.instagram.com #Instagram
+i-fallback.instagram.com #Instagram
 us-east1-aws.api.snapchat.com #Snapchat
 gcp.api.snapchat.com #Snapchat
 usc1-gcp-v62.api.snapchat.com #Snapchat
