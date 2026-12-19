@@ -1,3 +1,4 @@
+instantmessaging-pa.clients6.google.com #Google messages
 b-graph.facebook.com #Facebook
 graph-fallback.facebook.com #Facebook
 graph.instagram.com #Instagram
