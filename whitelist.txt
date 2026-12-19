@@ -1,14 +1,3 @@
-instantmessaging-pa.clients6.google.com #Google messages
-b-graph.facebook.com #Facebook
-graph-fallback.facebook.com #Facebook
-graph.instagram.com #Instagram
-graph-fallback.instagram.com #Instagram
-i-fallback.instagram.com #Instagram
-us-east1-aws.api.snapchat.com #Snapchat
-gcp.api.snapchat.com #Snapchat
-usc1-gcp-v62.api.snapchat.com #Snapchat
-us-central1-gcp.api.snapchat.com #Snapchat
-gateway.facebook.com #Facebook messenger
 1377x.to #Torrent
 1drv.ms #OneDrive
 27qc0ib0er.algolia.io #Patreon mobile app search
@@ -49,6 +38,7 @@ auth.samsungosp.com #Logging into Samsung on an Android device
 auth.split.io #MBNA mobile app
 beacons.ai #Social media link sharing biography site
 beacons.gcp.gvt2.com
+b-graph.facebook.com #Facebook
 bitli.pro #URL Shortener
 bitly.com #URL Shortener
 bit.ly #URL Shortener
@@ -131,7 +121,9 @@ forums.adafruit.com
 freegeoip.app #Public IP
 gab.com
 gamecopyworld.com
+gateway.facebook.com #Facebook messenger
 gateway.ixopay.com #DHL payment
+gcp.api.snapchat.com #Snapchat
 geo3.ggpht.com
 getpocket.cdn.mozilla.net #CDN for Pocket in FireFox
 getpocket.com #Pocket
@@ -143,6 +135,9 @@ go.microsoft.com
 googlehosted.l.googleusercontent.com
 goo.gl #Google URL Shortener
 graph.facebook.com #Facebook mobile app
+graph-fallback.facebook.com #Facebook
+graph-fallback.instagram.com #Instagram
+graph.instagram.com #Instagram
 graph.microsoft.com #SharePoint file browser
 graph.oculus.com #MetaQuest VR
 gstatic.com
@@ -153,12 +148,14 @@ history.google.com
 html-load.com #HTML loading of Sourceforge
 i9.ytimg.com #Youtube thumbnails
 icanhazip.com
+i-fallback.instagram.com #Instagram
 ifconfig.co #Public IP lookup
 ifconfig.me
 i.ibb.co #Image hosting
 images.ccbill.com
 img.ifunny.co #Funny image hosting
 imgur.com
+instantmessaging-pa.clients6.google.com #Google messages
 instantmessaging-pa.googleapis.com #Google Messages for Web
 ip2location.com
 ip4.seeip.org #See IP Address
@@ -303,8 +300,11 @@ uptime.com
 uptimerobot.com
 urlscan.io
 usa.kaspersky.com
+usc1-gcp-v62.api.snapchat.com #Snapchat
+us-central1-gcp.api.snapchat.com #Snapchat
 us.data2.mobile.pendo.io #Morgan Report
 us.data3.mobile.pendo.io #Morgan Report
+us-east1-aws.api.snapchat.com #Snapchat
 userlocation.googleapis.com
 user-queue.production-public.tubi.io #Tubi
 utclient.utorrent.com #uTorrent client
