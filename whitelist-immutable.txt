@@ -1,7 +1,8 @@
 api.ipinfo.io
-feverup.com #User-requested Fever access, 2026-11-14
+feverup.com #Fever
 gateway.ixopay.com #DHL payment
 track.parcelperform.com #DHL payments
 track.passportglobal.com #Package tracking
 track.purolator.com
-www.feverup.com #User-requested Fever access, 2026-11-14
+www.feverup.com #Fever
+trybe.pocketpills.com #PocketPills
