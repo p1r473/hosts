@@ -288,6 +288,8 @@ tracker2.itzmx.com #Torrent tracker
 tracker.bittor.pw #Torrent tracker
 tracker.coppersurfer.tk #Tracker
 tracker.trackerfix.com #Torrent tracker
+tracking.apc-pli.com #Parcel
+tracking.openborder.com #Parcel
 track.parcelperform.com #DHL payments
 track.passportglobal.com #Package tracking
 track.purolator.com
