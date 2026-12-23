@@ -73,6 +73,7 @@ cloudorchestranova.com #Pirated movie assets
 coingeek.com
 coinmarketcap.com
 community.kaspersky.com
+config.ff.harness.io #EQ Bank
 content-autofill.googleapis.com
 content.ctfs.com #Triangle app
 content.invisioncic.com #uTorrent forums
@@ -90,6 +91,7 @@ developer.spotify.com #Spotify
 device-api.urbanairship.com #Google News "more stories" thumbnails
 dev.virtualearth.net #Public IP
 dlvr.it #URL Shortener
+dns.google
 dns.msftncsi.com #Microsoft DNS checker
 downloads.intercomcdn.com #Website layouts that use Intercom help
 dts.podtrac.com
