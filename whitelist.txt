@@ -110,6 +110,7 @@ event.bblmw.com #Bambu printer
 eventopedia.cloudapp.net
 evtubescms.phncdn.com
 feedly.com
+feverup.com #Fever
 feverup.com #User-requested Fever access, 2026-11-14
 fidm.us1.gigya.com #Voila login
 firebaseinstallations.googleapis.com
@@ -294,6 +295,7 @@ trk.klclick1.com #Email unsubscribe
 trk.klclick2.com #Email unsubscribe
 trk.klclick3.com #Email unsubscribe
 trk.klclick.com #Email unsubscribe
+trybe.pocketpills.com #PocketPills
 tv.scdn.co #Spotify on Nvidia Shield
 update.utorrent.li
 uptime.com
@@ -330,6 +332,7 @@ www.duckdns.org
 www.ebates.com
 www.ecdinterface.philips.com #Control Hue from internet
 www.e-junkie.com
+www.feverup.com #Fever
 www.feverup.com #User-requested Fever access, 2026-11-14
 www.gamecopyworld.com
 www.goodreads.com
