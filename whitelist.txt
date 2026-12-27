@@ -114,7 +114,6 @@ eventopedia.cloudapp.net
 evtubescms.phncdn.com
 feedly.com
 feverup.com #Fever
-feverup.com #User-requested Fever access, 2026-11-14
 fidm.us1.gigya.com #Voila login
 firebaseinstallations.googleapis.com
 firebaseremoteconfig.googleapis.com
@@ -289,8 +288,6 @@ tracker2.itzmx.com #Torrent tracker
 tracker.bittor.pw #Torrent tracker
 tracker.coppersurfer.tk #Tracker
 tracker.trackerfix.com #Torrent tracker
-tracking.apc-pli.com #Parcel
-tracking.openborder.com #Parcel
 track.parcelperform.com #DHL payments
 track.passportglobal.com #Package tracking
 track.purolator.com
@@ -338,7 +335,6 @@ www.ebates.com
 www.ecdinterface.philips.com #Control Hue from internet
 www.e-junkie.com
 www.feverup.com #Fever
-www.feverup.com #User-requested Fever access, 2026-11-14
 www.gamecopyworld.com
 www.goodreads.com
 www.googleadservices.com
