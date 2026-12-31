@@ -354,6 +354,7 @@ www.sickrage.ca
 www.sony.net #Sony Bravia internet detection
 www.spotify.com #Spotify
 www.techtarget.com
+www.uber.com #Uber
 www.upload.ee #File sharing
 www.xnxx.com #XXX
 www.xvideos.com #XXX
