@@ -301,6 +301,7 @@ trk.klclick3.com #Email unsubscribe
 trk.klclick.com #Email unsubscribe
 trybe.pocketpills.com #PocketPills
 tv.scdn.co #Spotify on Nvidia Shield
+uber.com #Uber
 update.utorrent.li
 uptime.com
 uptimerobot.com
