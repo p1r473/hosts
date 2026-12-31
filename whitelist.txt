@@ -71,6 +71,7 @@ clients2.google.com
 clients6.google.com
 clients.l.google.com
 cloudorchestranova.com #Pirated movie assets
+cn-geo1.uber.com #Uber
 coingeek.com
 coinmarketcap.com
 community.kaspersky.com
