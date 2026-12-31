@@ -37,7 +37,6 @@ audio-fa.scdn.co #Spotify on Nvidia Shield
 audio-fa.spotify.com #Spotify audio server
 auth.samsungosp.com #Logging into Samsung on an Android device
 auth.split.io #MBNA mobile app
-auth.uber.com #Uber
 beacons.ai #Social media link sharing biography site
 beacons.gcp.gvt2.com
 b-graph.facebook.com #Facebook
@@ -72,7 +71,6 @@ clients2.google.com
 clients6.google.com
 clients.l.google.com
 cloudorchestranova.com #Pirated movie assets
-cn-geo1.uber.com #Uber
 coingeek.com
 coinmarketcap.com
 community.kaspersky.com
@@ -114,7 +112,6 @@ epoch.com
 event.bblmw.com #Bambu printer
 eventopedia.cloudapp.net
 evtubescms.phncdn.com
-ewp.uber.com #Uber
 feedly.com
 feverup.com #Fever
 feverup.com #User-requested Fever access, 2026-11-14
@@ -305,6 +302,7 @@ trk.klclick.com #Email unsubscribe
 trybe.pocketpills.com #PocketPills
 tv.scdn.co #Spotify on Nvidia Shield
 uber.com #Uber
+ubereats.com #Uber
 update.utorrent.li
 uptime.com
 uptimerobot.com

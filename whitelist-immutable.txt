@@ -1,7 +1,4 @@
 api.ipinfo.io
-auth.uber.com #Uber
-cn-geo1.uber.com #Uber
-ewp.uber.com #Uber
 feverup.com #Fever
 gateway.ixopay.com #DHL payment
 track.parcelperform.com #DHL payments
@@ -9,6 +6,7 @@ track.passportglobal.com #Package tracking
 track.purolator.com
 trybe.pocketpills.com #PocketPills
 uber.com #Uber
+ubereats.com #Uber
 www.feverup.com #Fever
 www.uber.com #Uber
 www.ubereats.com #Uber
