@@ -113,6 +113,7 @@ epoch.com
 event.bblmw.com #Bambu printer
 eventopedia.cloudapp.net
 evtubescms.phncdn.com
+ewp.uber.com #Uber
 feedly.com
 feverup.com #Fever
 feverup.com #User-requested Fever access, 2026-11-14

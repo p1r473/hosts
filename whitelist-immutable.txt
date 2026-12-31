@@ -1,5 +1,6 @@
 api.ipinfo.io
 cn-geo1.uber.com #Uber
+ewp.uber.com #Uber
 feverup.com #Fever
 gateway.ixopay.com #DHL payment
 track.parcelperform.com #DHL payments
