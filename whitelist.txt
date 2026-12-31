@@ -70,12 +70,7 @@ clients1.google.com
 clients2.google.com
 clients6.google.com
 clients.l.google.com
-cloudflare-weighted.uber.com #Uber
 cloudorchestranova.com #Pirated movie assets
-cn-dc1.uber.com #Uber
-cn-geo1.uber.com #Uber
-cn-neg.cfe.uber.com #Uber
-cn-neg-geo.cfe.uber.com #Uber
 coingeek.com
 coinmarketcap.com
 community.kaspersky.com
@@ -117,7 +112,6 @@ epoch.com
 event.bblmw.com #Bambu printer
 eventopedia.cloudapp.net
 evtubescms.phncdn.com
-ewp.uber.com #Uber
 feedly.com
 feverup.com #Fever
 feverup.com #User-requested Fever access, 2026-11-14
