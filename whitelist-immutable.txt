@@ -1,4 +1,5 @@
 api.ipinfo.io
+auth.uber.com #Uber
 cn-geo1.uber.com #Uber
 ewp.uber.com #Uber
 feverup.com #Fever
