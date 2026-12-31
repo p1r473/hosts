@@ -1,4 +1,10 @@
 api.ipinfo.io
+cloudflare-weighted.uber.com #Uber
+cn-dc1.uber.com #Uber
+cn-geo1.uber.com #Uber
+cn-neg-geo.cfe.uber.com #Uber
+cn-neg.cfe.uber.com #Uber
+ewp.uber.com #Uber
 feverup.com #Fever
 gateway.ixopay.com #DHL payment
 track.parcelperform.com #DHL payments
