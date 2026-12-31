@@ -37,6 +37,7 @@ audio-fa.scdn.co #Spotify on Nvidia Shield
 audio-fa.spotify.com #Spotify audio server
 auth.samsungosp.com #Logging into Samsung on an Android device
 auth.split.io #MBNA mobile app
+auth.uber.com #Uber
 beacons.ai #Social media link sharing biography site
 beacons.gcp.gvt2.com
 b-graph.facebook.com #Facebook
