@@ -76,6 +76,7 @@ coingeek.com
 coinmarketcap.com
 community.kaspersky.com
 config.ff.harness.io #EQ Bank
+content22.bmo.com #BMO app
 content-autofill.googleapis.com
 content.ctfs.com #Triangle app
 content.invisioncic.com #uTorrent forums
