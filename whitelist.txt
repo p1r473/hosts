@@ -81,6 +81,7 @@ content.ctfs.com #Triangle app
 content.invisioncic.com #uTorrent forums
 cs531.wpc.edgecastcdn.net #CNAME for video.twimg.com, breaks Twitter videos
 csp.withgoogle.com #Content Security Policy is designed to make applications more secure against common web vulnerabilities, cross-site scripting
+c.tadst.com #Time and Date / countdown assets
 ctrk.klclick1.com #Email unsubscribe
 ctrk.klclick.com #Mailing liwt unsubscribe
 cutt.ly #URL Shortener
